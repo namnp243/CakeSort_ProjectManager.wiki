@@ -28,7 +28,7 @@ Chúng ta áp dụng quy trình **Scrum** ở mức linh hoạt theo từng giai
 
 ### 1. Xây dựng Product Backlog
 - Product Owner tạo Product Backlog bao gồm danh sách các tính năng và yêu cầu cho game, ví dụ: hệ thống kéo và thả để sắp xếp lát bánh, cơ chế ghép nối lát bánh và hoàn thành bánh, cơ chế thắng - thua, hiệu ứng chuyển động mượt mà cho các lát bánh, tích hợp quảng cáo, tối ưu hóa hiệu suất game cho các thiết bị di động, v.v.
-- Xem chi tiết Product Backlog tại đây [Cake Sort - Product Backlog](https://github.com/users/LotusGame/projects/6)
+- Xem chi tiết Product Backlog tại đây [Cake Sort - Product Backlog]()
 ### 2. Xác định mục tiêu cho Sprint
 - **Xây dựng mục tiêu cụ thể cho Sprint:** trước mỗi Sprint, Product Owner cần xác định được rõ ràng mục tiêu của Sprint. Trong phát triển game, Sprint đầu tiên thường hướng tới mục tiêu xây dựng gammeplay cơ bản - bỏ qua các yếu tố âm thanh, hiệu ứng, đồ họa đẹp mắt.
 - Sau Sprint đầu tiên "Basic Gameplay" thường sẽ là các Sprint: "Gameplay - Refinement" -> "Gameplay - Bug Fixing" -> "Gameplay - Optimize"
