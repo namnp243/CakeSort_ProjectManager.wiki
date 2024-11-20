@@ -6,7 +6,7 @@
 - Theme: Cooking, Baking theme
 
 ### Phương pháp áp dụng trong phát triển dự án
-Chúng ta áp dụng quy trình **Scrum** ở mức linh hoạt theo từng giai đoạn và quy mô nhân sự. Tìm hiểu thêm về Scrum ở đây [Đọc chi tiết](https://github.com/LotusGame/Repo_CakeSort/wiki/Scrum-trong-ph%C3%A1t-tri%E1%BB%83n-Game)
+Chúng ta áp dụng quy trình **Scrum** ở mức linh hoạt theo từng giai đoạn và quy mô nhân sự. Tìm hiểu thêm về Scrum ở đây [Đọc chi tiết](https://github.com/namnp243/CakeSort_ProjectManager/wiki/Scrum-trong-ph%C3%A1t-tri%E1%BB%83n-Game)
 
 ### Các công cụ phục vụ phát triển dự án
 - Công cụ làm việc nhóm: Telegram
