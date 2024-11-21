@@ -15,7 +15,7 @@ Chúng ta áp dụng quy trình **Scrum** ở mức linh hoạt theo từng giai
 - Công cụ quản lý Assets: Github Project, Google Driver
 
 ### Reference:
-- **Scrum Project Template** [Cake Sort - Github Project]()
+- **Scrum Project Template** [Cake Sort - Github Project](https://github.com/users/namnp243/projects/1/views/2)
 - **Game Reference** [Cake Sort Puzzle 3D](https://apps.apple.com/vn/app/cake-sort-x%E1%BA%BFp-b%C3%A1nh-s%E1%BA%AFc-m%C3%A0u/id6448392144?l=vi)
 - **Game Design Document** [Xem chi tiết](https://docs.google.com/document/u/2/d/1i9aTQWcl0AFw7tRFEjyVdTGW3isislS9FXVW5WVE3g8/edit?usp=drive_web&ouid=116796388773538111363)
 - **Game Config Table** [Xem chi tiết](https://docs.google.com/spreadsheets/d/1uY0wxJoimFAjK8rJK4vExZUZgLkTJbaIyqdmdMBHSew/edit?gid=1055741881#gid=1055741881)
