@@ -1,3 +1,3 @@
 ## Đang trong quá trình xây dựng tài liệu hướng dẫn sử dụng Github Project...
-
+## Sẽ thuyết trình về các tính năng kiểm soát tiến độ dự án và phân tích dữ liệu để cải tiến các issues phát sinh trong quá trình phát triển game
 - **Scrum Project Template** [Cake Sort - Github Project](https://github.com/users/namnp243/projects/1/views/2)
